@@ -13,4 +13,4 @@ transport, never for content: a modified or forged manifest fails
 signature verification and is ignored. Monotonic `v` blocks replay of
 an older signed manifest.
 
-Current: v1, issued 1796105861
+Current: v1, issued 1796111581
